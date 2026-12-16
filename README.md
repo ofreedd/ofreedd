@@ -6,25 +6,33 @@
 
 > Beyond Technology. Transforming Tomorrow.
 
-Developer since 1993, from the 8051 microcontroller to biosensors and biomedical electronics. Filmmaker and screenwriter with 400+ productions, now building technology consulting, data intelligence and hardware development between London and Brazil.
+Developer since 1993, from the 8051 microcontroller to biotechnology sensors and biomedical electronics. Filmmaker and screenwriter with 400+ productions, now building technology consulting, data intelligence and hardware development between London and Brazil.
 
-## Rust and sensor development
+## Biotechnology sensors
 
-Hardware, IoT, microcontrollers and sensors are my core. Rust for firmware, performance and reliability where sensors meet the real world. Python for data, automation and rapid prototyping.
+Biosensors and diagnostics R&D at Lunnefy: biochemical markers, analytical solutions for bioprocessing, clinical and veterinary markets, and sensor systems designed to improve patient health through innovation.
 
-### Telemetry resilience
+## Industrial IoT applications
 
-Failure testing for sensor systems, a way to avoid the famous phrase "on my computer it works". Run the full infrastructure your sensor network needs, as a simple test, and see how it behaves when parts of it fail randomly: board offline, network down, database unavailable. The dashboard keeps showing last known data with last sync, and the line resumes when data returns.
+Industrial IoT from board to dashboard: microcontrollers, embedded firmware in Rust and C, edge AI, and resilient infrastructure tested against failure, so "on my computer it works" never reaches production.
 
-### WebAssembly
+## Telemetry and sensor control
 
-Rust compiled to WebAssembly, running in the browser at close to native speed, without installers. Sensor dashboards, signal processing and gauges rendered locally, fast and safe.
+Live telemetry and sensor control running 24/7: temperature, humidity, pressure, noise, motion and magnetic field, with historical charts, alerts, last sync and offline resilience at [eximius.com.br/telemetry-lab](https://eximius.com.br/telemetry-lab).
+
+## Compliance
+
+Software auditing and testing, security by design, sanitized public data, authenticated administration, and systems built to be verifiable, auditable and compliant.
+
+## Rust, Python and WebAssembly
+
+Rust for firmware, performance and reliability where sensors meet the real world, compiled to WebAssembly for fast browser dashboards without installers. Python for data, automation and rapid prototyping.
 
 ## What I build
 
 - **Lunnefy** — biosensors, diagnostics and biomedical electronics R&D
 - **Eximius Labs** — technology consulting, data intelligence, hardware development, software auditing
-- **Telemetry Lab** — a live data-center environment dashboard fed by an embedded board, running 24/7 at [eximius.com.br/telemetry-lab](https://eximius.com.br/telemetry-lab)
+- **Telemetry Lab** — a live data-center environment dashboard fed by an embedded board
 
 ## Stack
 
