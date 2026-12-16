@@ -42,8 +42,3 @@ Hardware · IoT · Microcontrollers · Sensors · Biosensors · Embedded C · Ru
 
 [eximius.com.br](https://eximius.com.br) · [Bio](https://eximius.com.br/bio) · [@lunnefy](https://instagram.com/lunnefy) · [@ofreedd](https://x.com/ofreedd)
 
-## GitHub stats
-
-![Fred Alves GitHub stats](https://github-readme-stats.vercel.app/api?username=ofreedd&show_icons=true&theme=dark&bg_color=000000&title_color=3dff7e&icon_color=3dff7e&text_color=ffffff&border_color=3dff7e)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ofreedd&layout=compact&theme=dark&bg_color=000000&title_color=3dff7e&text_color=ffffff&border_color=3dff7e)
