@@ -6,7 +6,7 @@
 
 > Beyond Technology. Transforming Tomorrow.
 
-Developer since 1993, from the 8051 microcontroller to biosensors and biomedical electronics. Filmmaker and screenwriter with 400+ productions, now building technology consulting, data intelligence and hardware development between Lisbon, London and Brazil.
+Developer since 1993, from the 8051 microcontroller to biosensors and biomedical electronics. Filmmaker and screenwriter with 400+ productions, now building technology consulting, data intelligence and hardware development between London and Brazil.
 
 ## What I build
 
