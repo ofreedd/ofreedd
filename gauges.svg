@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<rect width="900" height="260" fill="#000"/>
+<style>.arc{fill:none;stroke-width:14;stroke-linecap:round}.bg{stroke:#222}.t{font-family:Arial;font-size:20px;fill:#fff;text-anchor:middle}.l{font-family:Arial;font-size:14px;fill:#3dff7e;text-anchor:middle;letter-spacing:3px}</style>
+<g transform="translate(150,150)"><path class="arc bg" d="M-90,0 A90,90 0 0 1 90,0"/><path class="arc" stroke="#3dff7e" stroke-dasharray="200 283" d="M-90,0 A90,90 0 0 1 90,0"><animate attributeName="stroke-dasharray" values="120 283;230 283;120 283" dur="4s" repeatCount="indefinite"/></path><text class="t" y="45">16.5°C</text><text class="l" y="75">TEMPERATURE</text></g>
+<g transform="translate(450,150)"><path class="arc bg" d="M-90,0 A90,90 0 0 1 90,0"/><path class="arc" stroke="#4da3ff" stroke-dasharray="180 283" d="M-90,0 A90,90 0 0 1 90,0"><animate attributeName="stroke-dasharray" values="240 283;150 283;240 283" dur="5s" repeatCount="indefinite"/></path><text class="t" y="45">66%</text><text class="l" y="75">HUMIDITY</text></g>
+<g transform="translate(750,150)"><path class="arc bg" d="M-90,0 A90,90 0 0 1 90,0"/><path class="arc" stroke="#ffd257" stroke-dasharray="220 283" d="M-90,0 A90,90 0 0 1 90,0"><animate attributeName="stroke-dasharray" values="200 283;260 283;200 283" dur="6s" repeatCount="indefinite"/></path><text class="t" y="45">1020 hPa</text><text class="l" y="75">PRESSURE</text></g>
+</svg>
