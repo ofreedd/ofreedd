@@ -16,7 +16,7 @@ Developer since 1993, from the 8051 microcontroller to biosensors and biomedical
 
 ## Stack
 
-Embedded C · Python · SQL · JavaScript · Cloudflare Workers/D1 · Arduino · Linux
+Hardware · IoT · Microcontrollers · Sensors · Biosensors · Embedded C · Python · SQL · JavaScript · Arduino · Raspberry Pi · BBC micro:bit · Linux · Edge AI · Telemetry
 
 ## Find me
 
